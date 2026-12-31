@@ -12,7 +12,7 @@ A modern, responsive academic management portal built with **Next.js (App Router
 ## Tech Stack
 
 - Next.js (App Router) + TypeScript
-- Tailwind CSS + shadcn/ui-style primitives
+- Tailwind CSS (design rules in `DESIGN.md`)
 - `@notionhq/client`
 - `lucide-react` & `date-fns`
 

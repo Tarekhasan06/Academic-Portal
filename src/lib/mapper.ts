@@ -180,7 +180,7 @@ export function classifyRecordType(rawType: string | null): RecordCategory {
   const value = (rawType ?? "").trim().toLowerCase();
   if (!value) return "other";
 
-  if (value.includes("quiz") || value.includes("ct") || value.includes("exam") || value.includes("viva")) {
+  if (value.includes("quiz") || /\bct\b/.test(value) || value.includes("exam") || value.includes("viva")) {
     return "quiz";
   }
   if (value.includes("assign") || value.includes("homework") || value.includes("lab report") || value.includes("submission") || value.includes("project")) {
