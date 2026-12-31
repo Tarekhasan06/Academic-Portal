@@ -22,7 +22,9 @@ Built by a student for their own section, fed live from the board the class alre
 
 - Data: Notion database, fetched server-side, cached 5 minutes (`src/lib/notion.ts`). Properties: Title, Course, Course name, Date, Link, Marks, Noted by, Posted, Prep by, Semester, Status (To do / In progress / Done), Topics, Type, Countdown, Cutoff (days).
 - Record categories: quiz, assignment, announcement, syllabus, event, note, resource, playlist, class-log, other.
-- Routes: Dashboard, Courses (+ course detail), Assessments, Calendar, Class Notes, Resources, Class Progress. Global search (Ctrl/Cmd K).
+- Routes: Home, Schedule (coming up, finished, month), Courses (+ one page per course), Files (notes, shared folders, recordings). Search everywhere (Ctrl/Cmd K). Old addresses redirect.
+- The board's Topics text also holds room, length and time; the site pulls those out and shows the rest as what to study.
+- Items are often left as To do after the event. A quiz or exam counts as over 2 hours after it starts, whatever its status.
 - Deployed on Vercel (project `academic-portal`).
 
 ## Capabilities and Constraints
@@ -41,4 +43,4 @@ Real data lives only in Notion. No testimonials, usage stats, or logos exist; do
 1. "What's next" beats everything: urgency and due dates lead every surface.
 2. Phone-first glanceability; depth is one tap away.
 3. Trust the board: show who prepped/noted and when it synced; never invent data.
-4. Every course is recognizable at a glance, consistently across pages.
+4. Plain words only. In November 2026 a ticket theme used words like legs, used and D-01; classmates found it confusing, so it was replaced.

@@ -17,10 +17,6 @@ export interface CourseInfo {
   slug: string;
   name: string;
   shortName: string;
-  color: string;
-  badgeClass: string;
-  dotClass: string;
-  borderClass: string;
   isLab: boolean;
 }
 
@@ -52,18 +48,4 @@ export interface PortalDataResult {
   configured: boolean;
   error: string | null;
   fetchedAt: string;
-}
-
-export interface CourseSummary {
-  course: CourseInfo;
-  totalItems: number;
-  pendingCount: number;
-  completedCount: number;
-  quizzesCount: number;
-  assignmentsCount: number;
-  notesCount: number;
-  resourcesCount: number;
-  playlistsCount: number;
-  classLogsCount: number;
-  nextDue: AcademicRecord | null;
 }
